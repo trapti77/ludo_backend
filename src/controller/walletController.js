@@ -3,15 +3,14 @@ import { sequelize } from "../config/database.js";
 import { User } from "../model/userModel.js";
 import { Transaction } from "../model/transactionModel.js";
 import crypto from "crypto";
-import Razorpay from "razorpay";
 import dotenv from "dotenv";
 
 dotenv.config();
 
-const instance = new Razorpay({
-  key_id: process.env.RAZORPAY_KEY_ID,
-  key_secret: process.env.RAZORPAY_KEY_SECRET,
-});
+// const instance = new Razorpay({
+//   key_id: process.env.RAZORPAY_KEY_ID,
+//   key_secret: process.env.RAZORPAY_KEY_SECRET,
+// });
 
 //console.log("id ::::::", process.env.RAZORPAY_KEY_ID);
 //console.log("secret:::::::::", process.env.RAZORPAY_KEY_SECRET);
